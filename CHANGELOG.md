@@ -1,3 +1,15 @@
+# [5.0.0-beta.1](https://github.com/ngneat/lib/compare/v4.0.0...v5.0.0-beta.1) (2022-08-22)
+
+
+### Features
+
+* updated packages and Angular v14 support ([6e45f8a](https://github.com/ngneat/lib/commit/6e45f8a18eee79031fc0581d151f90a18b619e40))
+
+
+### BREAKING CHANGES
+
+* Angular v14 support
+
 # [4.0.0](https://github.com/ngneat/lib/compare/v3.0.1...v4.0.0) (2022-08-22)
 
 
