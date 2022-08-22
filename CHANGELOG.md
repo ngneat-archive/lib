@@ -1,3 +1,15 @@
+# [4.0.0-beta.1](https://github.com/ngneat/lib/compare/v3.0.1...v4.0.0-beta.1) (2022-08-22)
+
+
+### Features
+
+* updated packages and angular v13 support ([229e120](https://github.com/ngneat/lib/commit/229e120976c9a1c7810b5168d2c1185b00d2561f))
+
+
+### BREAKING CHANGES
+
+* Angular v13 support with updated packages
+
 ## [3.0.1](https://github.com/ngneat/lib/compare/v3.0.0...v3.0.1) (2021-12-08)
 
 
