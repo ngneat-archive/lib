@@ -3,7 +3,7 @@ import { addPackageToPackageJsonFactory } from "../../utils/package";
 
 export function installSchematicsDependencies(
   host: Tree,
-  onlySchematics = false,
+  onlySchematics = false
 ): void {
   const addPackageToPackageJson = addPackageToPackageJsonFactory(
     host,
@@ -17,7 +17,7 @@ export function installSchematicsDependencies(
     },
     {
       name: "jsonc-parser",
-      version: "^3.0.0",
+      version: "^3.1.0",
     },
   ];
 
@@ -25,15 +25,15 @@ export function installSchematicsDependencies(
     const semanticReleaseDeps = [
       {
         name: "@semantic-release/changelog",
-        version: "^5.0.1",
+        version: "^6.0.1",
       },
       {
         name: "@semantic-release/git",
-        version: "^9.0.0",
+        version: "^10.0.1",
       },
       {
         name: "semantic-release",
-        version: "^17.3.8",
+        version: "^19.0.3",
       },
     ];
     deps = deps.concat(semanticReleaseDeps);

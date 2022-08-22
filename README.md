@@ -70,6 +70,7 @@ ng add @ngneat/lib @scope/toaster # change @scope/toaster with your lib name
 
 | Angular | @ngneat/lib |
 | ------- | ----------- |
+| v13     | 4.x.x       |
 | v12     | 3.x.x       |
 | v11     | 2.x.x       |
 
