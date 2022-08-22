@@ -48,12 +48,14 @@ export function installDependencies(options: Schema): Rule {
     if (!options.skipLib) {
       if (!options.skipSpectator) {
         // install spectator synchronously so we can use it for external schematics command later on.
-        execSync("npm install --silent --save-dev @ngneat/spectator@10.0.1");
-        deps.push({ name: "@ngneat/spectator", version: "^10.0.1" });
+        execSync("npm install --silent --save-dev @ngneat/spectator@11.1.3", {
+          windowsHide: true,
+        });
+        deps.push({ name: "@ngneat/spectator", version: "^11.1.3" });
       }
       if (!options.skipAngularCliGhPages) {
         // install angular-cli-ghpages synchronously so we can use it for external schematics command later on.
-        execSync("npm install --silent --save-dev angular-cli-ghpages", {
+        execSync("npm install --silent --save-dev angular-cli-ghpages@1.0.3", {
           windowsHide: true,
         });
         deps.push({ name: "angular-cli-ghpages", version: "^1.0.3" });
