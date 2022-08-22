@@ -11,7 +11,7 @@ import {
 import { normalize, strings, workspaces } from "@angular-devkit/core";
 import { Schema } from "../schema";
 import { Schema as CreateSchematicsSchema } from "./schema";
-import * as stringifyObject from "stringify-object";
+// import stringifyObject from "stringify-object";
 
 export function copyFiles(
   importModule: boolean,
@@ -23,7 +23,7 @@ export function copyFiles(
   project: workspaces.ProjectDefinition,
   onlySchematics = false
 ): Source {
-  const importModuleSet = stringifyObject(
+  const importModuleSet = JSON.stringify(
     importModule
       ? [
           {
@@ -32,8 +32,7 @@ export function copyFiles(
             importPath: scopeWithName,
           },
         ]
-      : [],
-    { singleQuotes: true, indent: "  " }
+      : []
   );
 
   let packagesWithVersion: { name: string; version: string }[] = [];
@@ -70,10 +69,7 @@ export function copyFiles(
       classify: strings.classify,
       scopeWithName,
       importStatement,
-      packagesWithVersion: stringifyObject(packagesWithVersion, {
-        singleQuotes: true,
-        indent: "  ",
-      }),
+      packagesWithVersion: JSON.stringify(packagesWithVersion),
       importModuleSet,
       parse: JSON.parse,
       depthFromRootLib,

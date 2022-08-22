@@ -9,11 +9,11 @@ export function installDependencies(options: Schema): Rule {
     const deps = [
       {
         name: "@commitlint/cli",
-        version: "^12.0.1",
+        version: "^17.0.3",
       },
       {
         name: "@commitlint/config-conventional",
-        version: "^12.0.1",
+        version: "^17.0.3",
       },
       {
         name: "all-contributors-cli",
@@ -21,15 +21,15 @@ export function installDependencies(options: Schema): Rule {
       },
       {
         name: "lint-staged",
-        version: "^10.5.4",
+        version: "^13.0.3",
       },
       {
         name: "prettier",
-        version: "^2.2.1",
+        version: "^2.7.1",
       },
       {
         name: "husky",
-        version: "^5.1.2",
+        version: "^8.0.1",
       },
       {
         name: "cross-env",
@@ -37,28 +37,26 @@ export function installDependencies(options: Schema): Rule {
       },
       {
         name: "@types/jasmine",
-        version: "~3.6.0",
+        version: "^4.0.3",
       },
       {
         name: "commitizen",
-        version: "^4.2.4",
+        version: "^4.2.5",
       },
     ];
 
     if (!options.skipLib) {
       if (!options.skipSpectator) {
         // install spectator synchronously so we can use it for external schematics command later on.
-        execSync("npm install --silent --save-dev @ngneat/spectator", {
-          windowsHide: true,
-        });
-        deps.push({ name: "@ngneat/spectator", version: "^8.0.2" });
+        execSync("npm install --silent --save-dev @ngneat/spectator@10.0.1");
+        deps.push({ name: "@ngneat/spectator", version: "^10.0.1" });
       }
       if (!options.skipAngularCliGhPages) {
         // install angular-cli-ghpages synchronously so we can use it for external schematics command later on.
         execSync("npm install --silent --save-dev angular-cli-ghpages", {
           windowsHide: true,
         });
-        deps.push({ name: "angular-cli-ghpages", version: "^1.0.0-rc.1" });
+        deps.push({ name: "angular-cli-ghpages", version: "^1.0.3" });
       }
     }
 
